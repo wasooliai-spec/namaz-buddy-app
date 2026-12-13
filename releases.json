@@ -1,0 +1,44 @@
+[
+    {
+        "name":  "Beta 13",
+        "beta":  13,
+        "version":  "1.0.0",
+        "build":  "12",
+        "date":  "2026-12-13T19:40:46Z",
+        "sizeMB":  83.8,
+        "notes":  [
+                      "Home shows the time left to pray the current namaz (Fajr until sunrise),Live countdown in the status bar; old prayer alerts clear themselves,Add buddies by @username, with search; set yours on the Me tab,Group messages now notify you, with vibration,Invite code and message boxes stay above the keyboard"
+                  ],
+        "easBuildId":  "59e17f31-f6f5-450a-93ea-59e7fdd49246"
+    },
+    {
+        "name":  "Beta 12",
+        "beta":  12,
+        "version":  "1.0.0",
+        "build":  "11",
+        "date":  "2026-12-09T20:58:24Z",
+        "sizeMB":  83.8,
+        "notes":  [
+                      "Azaan now plays like an alarm, with a Test the azaan button",
+                      "Your location and nearby masjids update when you travel",
+                      "Email invites now notify the person you invite",
+                      "Update the app from inside the app"
+                  ],
+        "easBuildId":  "c1411973-4248-408f-a3bf-c47c500cc0eb"
+    },
+    {
+        "name":  "Beta 11",
+        "beta":  11,
+        "version":  "1.0.0",
+        "build":  "10",
+        "date":  "2026-12-07T19:05:07Z",
+        "sizeMB":  83.4,
+        "notes":  [
+                      "First version on this page",
+                      "Smaller download: about 50 MB less than earlier betas",
+                      "The Privacy section in Me now says what is kept and for how long",
+                      "Clearer message if an account has been blocked"
+                  ],
+        "easBuildId":  "71dfa647-c759-4413-abb1-b175b347ec94"
+    }
+]

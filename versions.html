@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What's new · Namaz Buddy</title>
+<meta name="description" content="Prayer times, azaan, Qibla and prayer groups. Download the Namaz Buddy beta for Android.">
+<meta name="theme-color" content="#0D1424">
+<meta property="og:title" content="Namaz Buddy">
+<meta property="og:description" content="Prayer times, azaan, Qibla and prayer groups. Download the beta for Android.">
+<meta property="og:image" content="icon.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Reem+Kufi:wght@500;700&display=swap">
+<style>
+/* The app's own "Dusk" palette: one dark look, on purpose. */
+:root {
+  --bg: #0D1424; --deep: #070B14; --surface: #172036; --raised: #24304D; --border: #2E3A58;
+  --text: #F2F4F8; --text2: #C9D1E2; --muted: #9AA6BF;
+  --accent: #FFB547; --accent2: #FF8A4C; --mint: #8EE6BE; --on-accent: #0D1424;
+  --sans: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --kufi: "Reem Kufi", "Space Grotesk", system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans);
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.wrap { max-width: 760px; margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; border-radius: 6px; }
+
+.hero { background: radial-gradient(120% 90% at 50% 0%, #24304D 0%, var(--bg) 62%); padding-block: 56px 40px; text-align: center; }
+.mark { width: 96px; height: 96px; border-radius: 26px; box-shadow: 0 10px 40px rgba(255, 181, 71, .18); }
+h1 { font: 700 2.6rem/1.1 var(--kufi); margin: 18px 0 6px; letter-spacing: .01em; }
+.ar { font: 500 1.15rem var(--kufi); color: var(--accent); margin: 0 0 10px; }
+.tagline { color: var(--text2); margin: 0 auto; max-width: 34ch; text-wrap: balance; }
+
+.get { margin-top: 28px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; background: var(--accent); color: var(--on-accent);
+  font: 700 1.1rem var(--sans); text-decoration: none; padding: 16px 28px; border-radius: 20px; min-height: 56px; }
+.btn:hover { background: #ffc46d; }
+.btn svg { width: 22px; height: 22px; flex: none; }
+.meta { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+.meta b { color: var(--mint); font-weight: 500; }
+.ios { color: var(--muted); font-size: .85rem; }
+
+section { padding-block: 28px; border-top: 1px solid var(--raised); }
+h2 { font: 700 1.25rem var(--sans); margin: 0 0 14px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.feature { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 16px 18px; min-width: 0; }
+.feature h3 { margin: 0 0 4px; font-size: 1rem; color: var(--text); }
+.feature p { margin: 0; color: var(--muted); font-size: .92rem; }
+.feature .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); margin-right: 8px; vertical-align: middle; }
+
+ol.steps { margin: 0; padding-left: 1.3em; color: var(--text2); }
+ol.steps li { margin: 6px 0; padding-left: 4px; }
+
+.release { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 16px 18px; margin-bottom: 10px; }
+.release header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.release h3 { margin: 0; font-size: 1.05rem; }
+.release .date { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
+.release .chip { font-size: .72rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--on-accent);
+  background: var(--mint); border-radius: 999px; padding: 2px 9px; }
+.release ul { margin: 8px 0 0; padding-left: 1.2em; color: var(--text2); }
+.release li { margin: 3px 0; }
+.empty { color: var(--muted); }
+
+footer { padding-block: 28px 40px; border-top: 1px solid var(--raised); color: var(--muted); font-size: .88rem;
+  display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+footer a { color: var(--text2); }
+@media (prefers-reduced-motion: no-preference) { .btn { transition: background .15s; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a href="./"><img class="mark" src="icon.png" alt="Namaz Buddy home page" width="96" height="96"></a>
+    <h1>Namaz Buddy</h1>
+    <p class="ar" lang="ar" dir="rtl">رفيق الصلاة</p>
+    <p class="tagline">Prayer times, azaan and Qibla, with friends and family who remind each other to pray.</p>
+    <div class="get">
+      <a id="download" class="btn" href="namaz-buddy.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+        <span id="download-label">Download for Android</span>
+      </a>
+      <div class="meta" id="meta">Free beta for Android</div>
+      <div class="ios">iPhone version coming later.</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="what">
+    <h2 id="what">What it does</h2>
+    <div class="features">
+      <div class="feature"><h3><span class="dot"></span>Prayer times</h3><p>Worked out on your phone for where you are, with your madhab and method.</p></div>
+      <div class="feature"><h3><span class="dot"></span>Azaan</h3><p>Plays at each prayer time, even with the app closed. Choose the voice per prayer.</p></div>
+      <div class="feature"><h3><span class="dot"></span>Qibla</h3><p>Compass pointing to the Kaaba from wherever you are.</p></div>
+      <div class="feature"><h3><span class="dot"></span>Groups</h3><p>Family, friends or office groups that nudge each other at prayer time.</p></div>
+      <div class="feature"><h3><span class="dot"></span>Masjids nearby</h3><p>Find masjids around you on the map.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="install">
+    <h2 id="install">How to install</h2>
+    <ol class="steps">
+      <li>Open this page on your Android phone and tap <b>Download for Android</b>.</li>
+      <li>Open the downloaded file. If Android asks, allow your browser to install apps.</li>
+      <li>Tap <b>Install</b>, then open Namaz Buddy and sign in with Google.</li>
+      <li>To update later, open <b>Me</b>, then <b>App update</b> in the app. Your settings stay.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="new">
+    <h2 id="new">What's new</h2>
+    <div id="releases"><p class="empty">Loading versions…</p></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Namaz Buddy beta</span>
+  <span><a href="https://namaz-buddy-api-zmd4tza6fq-ww.a.run.app/privacy">Privacy policy</a></span>
+</footer>
+
+<script>
+(function () {
+  var fmtDate = function (iso) {
+    try { return new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }); }
+    catch (e) { return iso; }
+  };
+  var esc = function (s) { var d = document.createElement('div'); d.textContent = String(s); return d.innerHTML; };
+
+  fetch('releases.json', { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (list) {
+      var box = document.getElementById('releases');
+      if (!list.length) { box.innerHTML = '<p class="empty">The first version is on its way.</p>'; return; }
+      var latest = list[0];
+      document.getElementById('download').href = 'namaz-buddy.apk?v=' + encodeURIComponent(latest.build);
+      document.getElementById('download-label').textContent = 'Download ' + latest.name;
+      document.getElementById('meta').innerHTML =
+        '<b>' + esc(latest.name) + '</b> · ' + esc(fmtDate(latest.date)) + ' · ' + esc(latest.sizeMB) + ' MB · Android';
+      box.innerHTML = list.map(function (r, i) {
+        var notes = (r.notes || []).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
+        return '<article class="release"><header><h3>' + esc(r.name) + '</h3>' +
+          (i === 0 ? '<span class="chip">Latest</span>' : '') +
+          '<span class="date">' + esc(fmtDate(r.date)) + '</span></header>' +
+          (notes ? '<ul>' + notes + '</ul>' : '') + '</article>';
+      }).join('');
+    })
+    .catch(function () {
+      document.getElementById('releases').innerHTML = '<p class="empty">Couldn\'t load the version list. The download button still gets the newest version.</p>';
+    });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Namaz Buddy mark: two buddies under a masjid arch. Fits inside a circle of radius 50. -->
+  <path d="M28 80V48C28 35 41 28 50 17C59 28 72 35 72 48V80" fill="none" stroke="#FFB547" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42" cy="56" r="6" fill="#F2F4F8"/>
+  <circle cx="58" cy="56" r="6" fill="#F2F4F8"/>
+  <path d="M36 55a6 6 0 0 1 12 0z" fill="#8EE6BE"/>
+  <path d="M52 55a6 6 0 0 1 12 0z" fill="#8EE6BE"/>
+  <path d="M33 79v-6a9 9 0 0 1 18 0v6z" fill="#F2F4F8"/>
+  <path d="M49 79v-6a9 9 0 0 1 18 0v6z" fill="#F2F4F8" stroke="#0D1424" stroke-width="3" paint-order="stroke"/>
+  <path d="M76 16Q77 23 84 24Q77 25 76 32Q75 25 68 24Q75 23 76 16Z" fill="#FFB547"/>
+</svg>
